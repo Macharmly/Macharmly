@@ -39,8 +39,6 @@ A full-stack POS and inventory management system developed for a real business.
 - Reports and finance modules
 - Receipt printing
 
-**Live:** https://romaone.store
-
 ---
 
 ### Rowlr — Personal Finance Manager
