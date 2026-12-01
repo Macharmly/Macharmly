@@ -1,26 +1,26 @@
 # Hi, I'm Rowell 👋
 
-### BS Information Technology Graduate | Web Developer
+### BS Information Technology Graduate | Aspiring IT Professional
 
-I'm a fresh BSIT graduate passionate about building practical and user-focused web applications and business systems.
+I'm a BSIT graduate passionate about technology, software development, and building practical solutions to real-world problems.
 
-I enjoy working across the frontend, backend, and database layers of applications, with a focus on creating reliable functionality and solving real-world problems.
+I enjoy exploring different areas of IT, including web and mobile development, software testing, database management, and application support. I'm always eager to learn new technologies, improve my technical skills, and take on challenges that help me grow as an IT professional.
 
 ## 🛠️ Tech Stack
 
-**Languages**
+**Programming Languages**
 
 `PHP` `JavaScript` `TypeScript` `Python` `C++`
 
-**Frontend**
+**Web & Mobile Development**
 
-`React` `Vite` `HTML5` `CSS3` `Tailwind CSS`
+`React` `Vite` `Flutter` `Dart` `HTML5` `CSS3` `Tailwind CSS`
 
 **Backend & Database**
 
 `Node.js` `Express.js` `MySQL` `Supabase`
 
-**Tools**
+**Tools & Technologies**
 
 `Git` `GitHub` `Postman` `VS Code` `XAMPP`
 
@@ -32,12 +32,12 @@ A full-stack POS and inventory management system developed for a real business.
 
 **Tech:** React, TypeScript, Vite, Tailwind CSS, Node.js, Express.js, MySQL
 
-* Multi-business support
-* Role-based access control
-* POS and sales management
-* Inventory and stock movement tracking
-* Reports and finance modules
-* Receipt printing
+- Multi-business support
+- Role-based access control
+- POS and sales management
+- Inventory and stock movement tracking
+- Reports and finance modules
+- Receipt printing
 
 **Live:** https://romaone.store
 
@@ -45,7 +45,7 @@ A full-stack POS and inventory management system developed for a real business.
 
 ### Rowlr — Personal Finance Manager
 
-A modern personal finance web application for managing expenses, budgets, wallets, bills, savings, and net worth.
+A personal finance application for managing expenses, budgets, wallets, bills, savings, and net worth.
 
 **Tech:** React, Vite, JavaScript, Supabase, Groq AI
 
@@ -61,18 +61,18 @@ A web-based reservation and billing system designed to manage reservations, cust
 
 ## 📜 Certifications
 
-* Cisco Python Essentials 1 & 2
-* Cisco JavaScript Essentials 1 & 2
-* Cisco C++ Advanced
-* Certiport IT Specialist — Databases
-* Certiport IT Specialist — HTML & CSS
-* Wadhwani Job Ready Employability Skills
+- Cisco Python Essentials 1 & 2
+- Cisco JavaScript Essentials 1 & 2
+- Cisco C++ Advanced
+- Certiport IT Specialist — Databases
+- Certiport IT Specialist — HTML & CSS
+- Wadhwani Job Ready Employability Skills
 
 ## 📫 Connect With Me
 
-* LinkedIn: https://www.linkedin.com/in/rowell-castro/
-* Portfolio: https://rowellcastro.vercel.app/
-* Email: rowellrcastro@gmail.com
+- LinkedIn: https://www.linkedin.com/in/rowell-castro/
+- Portfolio: https://rowellcastro.vercel.app/
+- Email: rowellrcastro@gmail.com
 
 ---
 
